@@ -29,6 +29,7 @@ Son guncelleme: 2026-02-23
 ### Ilerleme Logu
 _(En yeni uste eklenir)_
 
+- **INBOX 1-13 tamamlandi** - Drawer scroll fix (subsections render at natural height, body scrolls)
 - **INBOX 1-12 tamamlandi** - Scroll fix, font boyutlari, mobile responsive (bottom sheet drawer)
 - **Tum AC'ler tamamlandi** - Drawer animasyonu, evolution chain path pruning, search auto-focus, dark theme default, list item bobbing, MSW test coverage eklendi. 220 test, 8 dosya, hepsi gecti.
 - **INBOX 1-9 tamamlandi** - Tum kullanici istekleri uygulanip test edildi
@@ -61,3 +62,4 @@ _(Henuz soru yok - tum isler tamamlandi. Yeni not/istek eklenirse adres edilir.)
 10. ~~scroll downlar cok bozuk. hem drawerin icinde hem listede bozuk. ilginc sekilde gridde duzgun calisiyo.~~ ✅ Flex chain height fix: `height:100vh` + `min-height:0` on all flex children, react-window now computes height correctly
 11. ~~text boyutlari genel olarak sikinti. hem abilitiesin ici hem descriptionda yazilar okunamayacak kadar kucuk~~ ✅ Font scale bumped: xs 0.5→0.625rem, sm 0.625→0.75rem, base 0.75→0.875rem, lg 0.875→1rem. Ability descriptions and flavor text also sized up
 12. ~~mobile friendliness 0. ozellikle drawer mobilde direkt calismiyor. zaten drawer desktop fonksiyonudur. mobilde bunu degistirelim. gerekirse iostaki gibi alttan gelen ve acilan bir drawer olsun~~ ✅ Full mobile responsive: drawer becomes iOS-style bottom sheet (75vh, slide-up animation, drag handle, backdrop overlay), compact header, touch-friendly tap targets (min 44px), horizontal scroll for form tabs
+13. ~~drawerin icinde scrolling problemi var. drawer aslinda scrollable bir section olmali. sen onun yerine icindeki subsectionlari ufaltip, drawerin sayfa boyunu asmamasindan emin olmaya calisiyorsun. bu yanlis. baksana drawerin icindeki cogu subsectionin yazilari icine sigmamis bile.~~ ✅ Drawer body now fully scrollable: `.body > * { flex-shrink: 0 }` lets subsections render at natural height, ability description max-height increased to 500px

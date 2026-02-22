@@ -63,11 +63,17 @@
 /* Scrollable body */
 .body {
   flex: 1;
+  min-height: 0;
   overflow-y: auto;
   padding: var(--ds-space-lg);
   display: flex;
   flex-direction: column;
   gap: var(--ds-space-lg);
+}
+
+/* All direct children of .body should never shrink — let body scroll instead */
+.body > * {
+  flex-shrink: 0;
 }
 
 /* Sprite area */
@@ -230,7 +236,7 @@
 }
 
 .abilityDescriptionOpen {
-  max-height: 200px;
+  max-height: 500px;
   padding: 8px;
 }
 
