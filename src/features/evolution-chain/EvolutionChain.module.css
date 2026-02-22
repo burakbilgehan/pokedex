@@ -125,3 +125,22 @@
   text-align: center;
   padding: var(--ds-space-md);
 }
+
+/* ============================================
+   Mobile Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .chain {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .node {
+    min-width: 68px;
+    padding: var(--ds-space-xs);
+    min-height: 44px;
+  }
+
+  .nodeName {
+    max-width: 72px;
+  }
+}

@@ -180,9 +180,16 @@ function App() {
           <PokemonList />
         </div>
         {drawerOpen && selectedPokemonId !== null && (
-          <div className="drawerArea">
-            <PokemonDetail />
-          </div>
+          <>
+            <div
+              className="drawerBackdrop"
+              onClick={() => dispatch(closeDrawer())}
+              aria-hidden="true"
+            />
+            <div className="drawerArea">
+              <PokemonDetail />
+            </div>
+          </>
         )}
       </main>
     </div>

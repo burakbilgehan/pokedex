@@ -284,6 +284,7 @@ export function PokemonDetail() {
 
   return (
     <aside className={styles.drawer} aria-label="Pokemon detail">
+      <div className={styles.dragHandle} />
       <div className={styles.titleBar}>
         <div className={styles.titleInfo}>
           <span className={styles.dexNumber}>

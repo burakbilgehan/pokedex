@@ -44,13 +44,13 @@
   --ds-font-pixel: 'Press Start 2P', monospace;
   --ds-font-mono: 'Courier New', monospace;
 
-  /* Font sizes (pixel font needs smaller sizes) */
-  --ds-font-xs: 0.5rem;
-  --ds-font-sm: 0.625rem;
-  --ds-font-base: 0.75rem;
-  --ds-font-lg: 0.875rem;
-  --ds-font-xl: 1rem;
-  --ds-font-2xl: 1.25rem;
+  /* Font sizes (pixel font needs careful sizing for readability) */
+  --ds-font-xs: 0.625rem;
+  --ds-font-sm: 0.75rem;
+  --ds-font-base: 0.875rem;
+  --ds-font-lg: 1rem;
+  --ds-font-xl: 1.125rem;
+  --ds-font-2xl: 1.375rem;
 
   /* Spacing */
   --ds-space-xs: 4px;

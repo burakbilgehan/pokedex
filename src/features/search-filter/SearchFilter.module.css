@@ -183,3 +183,33 @@
   font-size: var(--ds-font-xs);
   color: var(--ds-text-muted);
 }
+
+/* ============================================
+   Mobile Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .container {
+    padding: var(--ds-space-xs) var(--ds-space-md);
+    gap: var(--ds-space-xs);
+  }
+
+  .searchInput {
+    min-height: 40px;
+    font-size: var(--ds-font-base);
+  }
+
+  .filterSections {
+    flex-direction: column;
+    gap: var(--ds-space-xs);
+  }
+
+  .sectionToggle {
+    min-height: 36px;
+  }
+
+  /* Type and gen buttons bigger for touch */
+  .genButton {
+    min-height: 36px;
+    padding: var(--ds-space-sm);
+  }
+}

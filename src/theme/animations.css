@@ -24,6 +24,12 @@
   to { transform: translateX(100%); }
 }
 
+/* Bottom sheet slide up (mobile) */
+@keyframes ds-slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
 /* DS-style fade in */
 @keyframes ds-fade-in {
   from { opacity: 0; }

@@ -1,6 +1,7 @@
 /* Main drawer panel */
 .drawer {
-  height: 100%;
+  flex: 1;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   background: var(--ds-bg-dark);
@@ -211,7 +212,7 @@
 
 .expandIcon {
   margin-left: auto;
-  font-size: 0.4rem;
+  font-size: 0.5rem;
   color: var(--ds-text-muted);
 }
 
@@ -221,7 +222,7 @@
   transition: max-height 300ms ease, padding 300ms ease;
   padding: 0 8px;
   font-family: var(--ds-font-mono);
-  font-size: var(--ds-font-xs);
+  font-size: var(--ds-font-sm);
   color: var(--ds-text-secondary);
   line-height: 1.6;
   background: var(--ds-bg-surface);
@@ -235,7 +236,7 @@
 
 .hiddenBadge {
   font-family: var(--ds-font-pixel);
-  font-size: 0.4rem;
+  font-size: 0.5rem;
   color: var(--ds-accent-yellow);
   text-transform: uppercase;
 }
@@ -307,4 +308,89 @@
   align-items: center;
   justify-content: center;
   padding: var(--ds-space-xl);
+}
+
+/* Drag handle for mobile bottom sheet */
+.dragHandle {
+  display: none;
+}
+
+/* ============================================
+   Mobile Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .drawer {
+    border-radius: var(--ds-radius-lg) var(--ds-radius-lg) 0 0;
+  }
+
+  /* Show drag handle on mobile */
+  .dragHandle {
+    display: flex;
+    justify-content: center;
+    padding: var(--ds-space-sm) 0 0;
+    flex-shrink: 0;
+    cursor: grab;
+  }
+
+  .dragHandle::after {
+    content: '';
+    width: 36px;
+    height: 4px;
+    background: var(--ds-border-light);
+    border-radius: 2px;
+  }
+
+  .titleBar {
+    padding: var(--ds-space-xs) var(--ds-space-md);
+  }
+
+  .pokemonName {
+    font-size: var(--ds-font-base);
+  }
+
+  .closeButton {
+    width: 36px;
+    height: 36px;
+  }
+
+  .body {
+    padding: var(--ds-space-md);
+    gap: var(--ds-space-md);
+  }
+
+  .spriteArea {
+    min-height: 180px;
+    padding: var(--ds-space-md) 0;
+  }
+
+  /* Smaller sprite on mobile */
+  .spriteControls {
+    gap: var(--ds-space-xs);
+  }
+
+  .spriteToggle {
+    padding: var(--ds-space-xs) var(--ds-space-md);
+    min-height: 36px;
+  }
+
+  /* Form tabs scroll horizontally on mobile */
+  .formTabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: var(--ds-space-xs);
+  }
+
+  .formTab {
+    min-width: 72px;
+    flex-shrink: 0;
+    padding: 6px;
+    min-height: 44px;
+  }
+
+  /* Bigger ability tap targets */
+  .abilityChip {
+    min-height: 44px;
+    padding: var(--ds-space-sm);
+  }
 }
