@@ -1,0 +1,39 @@
+.statBar {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-sm);
+  margin-bottom: var(--ds-space-xs);
+}
+
+.statLabel {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-secondary);
+  width: 52px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.statTrack {
+  flex: 1;
+  height: 10px;
+  background: var(--ds-bg-dark);
+  border: 1px solid var(--ds-border-medium);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.statFill {
+  height: 100%;
+  border-radius: 1px;
+  transition: width var(--ds-transition-normal);
+}
+
+.statValue {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-primary);
+  width: 32px;
+  text-align: right;
+  flex-shrink: 0;
+}

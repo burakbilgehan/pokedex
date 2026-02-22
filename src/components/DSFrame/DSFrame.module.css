@@ -1,0 +1,31 @@
+.frame {
+  background: var(--ds-bg-card);
+  border: var(--ds-pixel-border);
+  border-radius: var(--ds-radius-md);
+  box-shadow: var(--ds-shadow-card);
+  overflow: hidden;
+}
+
+.frameHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ds-space-sm) var(--ds-space-md);
+  background: linear-gradient(180deg, var(--ds-bg-light) 0%, var(--ds-bg-medium) 100%);
+  border-bottom: var(--ds-pixel-border);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-sm);
+  color: var(--ds-text-primary);
+}
+
+.frameBody {
+  padding: var(--ds-space-md);
+}
+
+.frameInset {
+  background: var(--ds-bg-surface);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  box-shadow: var(--ds-shadow-inset);
+  overflow: hidden;
+}

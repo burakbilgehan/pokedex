@@ -1,0 +1,124 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(180deg, var(--ds-bg-light) 0%, var(--ds-bg-medium) 100%);
+  border-bottom: var(--ds-pixel-border);
+  padding: var(--ds-space-sm) var(--ds-space-lg);
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--ds-space-sm);
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-md);
+}
+
+.title {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-lg);
+  color: var(--ds-text-primary);
+  text-shadow: 2px 2px 0 var(--ds-bg-dark);
+}
+
+.subtitle {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-muted);
+}
+
+.themeToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-bg-card);
+  color: var(--ds-text-secondary);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background var(--ds-transition-fast), color var(--ds-transition-fast);
+}
+
+.themeToggle:hover {
+  background: var(--ds-bg-card-hover);
+  color: var(--ds-text-primary);
+}
+
+.layoutToggleGroup {
+  display: flex;
+  gap: 2px;
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  overflow: hidden;
+}
+
+.layoutToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: var(--ds-bg-card);
+  color: var(--ds-text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background var(--ds-transition-fast), color var(--ds-transition-fast);
+}
+
+.layoutToggle:hover {
+  background: var(--ds-bg-card-hover);
+  color: var(--ds-text-primary);
+}
+
+.layoutToggleActive {
+  background: var(--ds-accent-blue);
+  color: #ffffff;
+}
+
+.layoutToggleActive:hover {
+  background: var(--ds-accent-blue);
+  color: #ffffff;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.listArea {
+  flex: 1;
+  overflow: hidden;
+  transition: flex var(--ds-transition-slow);
+  min-width: 300px;
+}
+
+.listAreaWithDrawer {
+  /* list shrinks naturally as drawer takes space */
+}
+
+.drawerArea {
+  width: 520px;
+  flex-shrink: 0;
+  border-left: var(--ds-pixel-border);
+  overflow: hidden;
+  animation: ds-slide-in-right 250ms ease-out both;
+}

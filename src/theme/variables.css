@@ -1,0 +1,167 @@
+:root {
+  /* ============================================
+     Light Theme (default) — DS Diamond/Pearl aesthetic
+     Clean, bright, readable with blue accents
+     ============================================ */
+
+  /* Backgrounds */
+  --ds-bg-dark: #dce5f5;
+  --ds-bg-medium: #e8eef9;
+  --ds-bg-light: #f0f4ff;
+  --ds-bg-surface: #f5f7fc;
+  --ds-bg-card: #ffffff;
+  --ds-bg-card-hover: #f0f4ff;
+  --ds-bg-input: #ffffff;
+
+  /* Borders */
+  --ds-border-dark: #b8c8e0;
+  --ds-border-medium: #c8d6ea;
+  --ds-border-light: #dce5f2;
+  --ds-border-focus: #4a7de8;
+
+  /* Text */
+  --ds-text-primary: #1a2a4a;
+  --ds-text-secondary: #3a4a6a;
+  --ds-text-muted: #7a8a9a;
+  --ds-text-accent: #4a7de8;
+
+  /* Accent Colors */
+  --ds-accent-blue: #4a7de8;
+  --ds-accent-red: #e74c3c;
+  --ds-accent-green: #27ae60;
+  --ds-accent-yellow: #f1c40f;
+
+  /* Shadows */
+  --ds-shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+  --ds-shadow-card: 0 2px 0 #c8d6ea, 0 4px 8px rgba(0, 0, 0, 0.06);
+  --ds-shadow-elevated: 0 4px 0 #c8d6ea, 0 8px 16px rgba(0, 0, 0, 0.08);
+
+  /* Pixel border */
+  --ds-pixel-border: 3px solid var(--ds-border-dark);
+  --ds-pixel-border-light: 2px solid var(--ds-border-medium);
+
+  /* Fonts */
+  --ds-font-pixel: 'Press Start 2P', monospace;
+  --ds-font-mono: 'Courier New', monospace;
+
+  /* Font sizes (pixel font needs smaller sizes) */
+  --ds-font-xs: 0.5rem;
+  --ds-font-sm: 0.625rem;
+  --ds-font-base: 0.75rem;
+  --ds-font-lg: 0.875rem;
+  --ds-font-xl: 1rem;
+  --ds-font-2xl: 1.25rem;
+
+  /* Spacing */
+  --ds-space-xs: 4px;
+  --ds-space-sm: 8px;
+  --ds-space-md: 12px;
+  --ds-space-lg: 16px;
+  --ds-space-xl: 24px;
+  --ds-space-2xl: 32px;
+
+  /* Border radius */
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+
+  /* Transition */
+  --ds-transition-fast: 150ms ease;
+  --ds-transition-normal: 250ms ease;
+  --ds-transition-slow: 400ms ease;
+
+  /* Layout */
+  --ds-drawer-width: 480px;
+  --ds-list-item-height: 56px;
+  --ds-header-height: 100px;
+
+  /* Type Colors */
+  --type-normal: #a8a878;
+  --type-fighting: #c03028;
+  --type-flying: #a890f0;
+  --type-poison: #a040a0;
+  --type-ground: #e0c068;
+  --type-rock: #b8a038;
+  --type-bug: #a8b820;
+  --type-ghost: #705898;
+  --type-steel: #b8b8d0;
+  --type-fire: #f08030;
+  --type-water: #6890f0;
+  --type-grass: #78c850;
+  --type-electric: #f8d030;
+  --type-psychic: #f85888;
+  --type-ice: #98d8d8;
+  --type-dragon: #7038f8;
+  --type-dark: #705848;
+  --type-fairy: #ee99ac;
+
+  /* Stat Colors */
+  --stat-hp: #ff5959;
+  --stat-attack: #f5ac78;
+  --stat-defense: #fae078;
+  --stat-sp-atk: #9db7f5;
+  --stat-sp-def: #a7db8d;
+  --stat-speed: #fa92b2;
+}
+
+/* ============================================
+   Dark Theme — vibrant navy, not muddy
+   Deep blues with good contrast and vivid accents
+   ============================================ */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --ds-bg-dark: #1e2746;
+  --ds-bg-medium: #243052;
+  --ds-bg-light: #2a3860;
+  --ds-bg-surface: #2f3d6a;
+  --ds-bg-card: #2f3d5e;
+  --ds-bg-card-hover: #384870;
+  --ds-bg-input: #1a2240;
+
+  /* Borders */
+  --ds-border-dark: #151d35;
+  --ds-border-medium: #3a4d78;
+  --ds-border-light: #4e6490;
+  --ds-border-focus: #6b9cff;
+
+  /* Text */
+  --ds-text-primary: #f0f2f8;
+  --ds-text-secondary: #b0c0e0;
+  --ds-text-muted: #7080a8;
+  --ds-text-accent: #6b9cff;
+
+  /* Accent Colors */
+  --ds-accent-blue: #6b9cff;
+  --ds-accent-red: #ff6b6b;
+  --ds-accent-green: #5ddb8a;
+  --ds-accent-yellow: #ffd84a;
+
+  /* Shadows */
+  --ds-shadow-inset: inset 0 2px 4px rgba(0, 0, 0, 0.35);
+  --ds-shadow-card: 0 2px 0 #151d35, 0 4px 8px rgba(0, 0, 0, 0.25);
+  --ds-shadow-elevated: 0 4px 0 #151d35, 0 8px 16px rgba(0, 0, 0, 0.35);
+
+  /* Pixel border (re-resolve against dark theme border vars) */
+  --ds-pixel-border: 3px solid var(--ds-border-dark);
+  --ds-pixel-border-light: 2px solid var(--ds-border-medium);
+}
+
+/* Pokemon type color utility - background */
+.type-normal { --type-color: var(--type-normal); }
+.type-fighting { --type-color: var(--type-fighting); }
+.type-flying { --type-color: var(--type-flying); }
+.type-poison { --type-color: var(--type-poison); }
+.type-ground { --type-color: var(--type-ground); }
+.type-rock { --type-color: var(--type-rock); }
+.type-bug { --type-color: var(--type-bug); }
+.type-ghost { --type-color: var(--type-ghost); }
+.type-steel { --type-color: var(--type-steel); }
+.type-fire { --type-color: var(--type-fire); }
+.type-water { --type-color: var(--type-water); }
+.type-grass { --type-color: var(--type-grass); }
+.type-electric { --type-color: var(--type-electric); }
+.type-psychic { --type-color: var(--type-psychic); }
+.type-ice { --type-color: var(--type-ice); }
+.type-dragon { --type-color: var(--type-dragon); }
+.type-dark { --type-color: var(--type-dark); }
+.type-fairy { --type-color: var(--type-fairy); }

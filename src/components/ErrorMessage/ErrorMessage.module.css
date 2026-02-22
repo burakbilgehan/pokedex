@@ -1,0 +1,38 @@
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-md);
+  padding: var(--ds-space-xl);
+  text-align: center;
+}
+
+.icon {
+  font-size: 2rem;
+  color: var(--ds-accent-red);
+}
+
+.message {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-sm);
+  color: var(--ds-text-secondary);
+  max-width: 300px;
+  line-height: 1.8;
+}
+
+.retryButton {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  padding: var(--ds-space-sm) var(--ds-space-lg);
+  background: var(--ds-bg-card);
+  color: var(--ds-text-primary);
+  border: var(--ds-pixel-border);
+  border-radius: var(--ds-radius-sm);
+  cursor: pointer;
+  transition: background var(--ds-transition-fast);
+}
+
+.retryButton:hover {
+  background: var(--ds-bg-card-hover);
+}

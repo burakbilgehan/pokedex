@@ -1,0 +1,96 @@
+@import './theme/index.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-base);
+  color: var(--ds-text-primary);
+  background: linear-gradient(180deg, var(--ds-bg-dark) 0%, var(--ds-bg-medium) 100%);
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar styling - DS themed */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ds-bg-dark);
+  border-left: var(--ds-pixel-border-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ds-border-light);
+  border-radius: var(--ds-radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ds-accent-blue);
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--ds-border-focus);
+  outline-offset: 2px;
+}
+
+/* Image rendering for pixel art */
+img[data-pixelated="true"] {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* DS Frame base style */
+.ds-frame {
+  background: var(--ds-bg-card);
+  border: var(--ds-pixel-border);
+  border-radius: var(--ds-radius-md);
+  box-shadow: var(--ds-shadow-card);
+}
+
+.ds-frame-inset {
+  background: var(--ds-bg-surface);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  box-shadow: var(--ds-shadow-inset);
+}
+
+/* Selection/highlight helper */
+.ds-selected {
+  background: var(--ds-bg-card-hover);
+  border-color: var(--ds-border-focus);
+}
+
+/* Prevent text selection on interactive elements */
+button,
+[role="button"],
+[role="option"],
+[role="listbox"] {
+  user-select: none;
+}
+
+a {
+  color: var(--ds-text-accent);
+  text-decoration: none;
+}

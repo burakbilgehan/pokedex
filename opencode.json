@@ -19,32 +19,6 @@
   "permission": {
     "edit": "allow",
     "bash": {
-      "*": "ask",
-      "git *": "allow",
-      "npm *": "allow",
-      "npx *": "allow",
-      "bun *": "allow",
-      "node *": "allow",
-      "tsc *": "allow",
-      "eslint *": "allow",
-      "prettier *": "allow",
-      "vitest *": "allow",
-      "jest *": "allow",
-      "ls*": "allow",
-      "dir*": "allow",
-      "cat *": "allow",
-      "grep *": "allow",
-      "rg *": "allow",
-      "find *": "allow",
-      "which *": "allow",
-      "where *": "allow",
-      "echo *": "allow",
-      "rm *": "ask",
-      "del *": "ask",
-      "curl *": "ask",
-      "wget *": "ask"
-    },
-    "skill": {
       "*": "allow"
     }
   },
@@ -76,6 +50,10 @@
         }
       }
     }
+  },
+
+  "keybinds": {
+    "app_exit": "ctrl+d,<leader>q"
   },
 
   "watcher": {

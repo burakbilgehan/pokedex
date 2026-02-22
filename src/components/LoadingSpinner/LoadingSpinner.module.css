@@ -1,0 +1,54 @@
+.spinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-md);
+  padding: var(--ds-space-xl);
+}
+
+.pokeball {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #e74c3c 0%, #e74c3c 45%, #0a0a1a 45%, #0a0a1a 55%, #e8e8e8 55%, #e8e8e8 100%);
+  border: 3px solid var(--ds-border-dark);
+  position: relative;
+  animation: ds-bob 1s ease-in-out infinite;
+}
+
+.pokeball::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e8e8e8;
+  border: 2px solid var(--ds-border-dark);
+}
+
+.text {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-muted);
+  animation: ds-blink 1.5s step-end infinite;
+}
+
+/* Skeleton variants */
+.skeleton {
+  border-radius: var(--ds-radius-sm);
+  animation: ds-skeleton-pulse 1.5s ease-in-out infinite;
+  background: var(--ds-bg-card);
+}
+
+.skeletonLine {
+  height: 12px;
+  margin-bottom: var(--ds-space-sm);
+}
+
+.skeletonRect {
+  width: 100%;
+}

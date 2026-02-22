@@ -1,0 +1,22 @@
+.sprite {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spriteImg {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ds-bg-surface);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  color: var(--ds-text-muted);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+}

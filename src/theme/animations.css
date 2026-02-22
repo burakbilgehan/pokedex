@@ -1,0 +1,65 @@
+/* DS-style animations */
+
+/* Blinking/pulsing cursor indicator - DS selection style */
+@keyframes ds-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* Gentle bobbing animation for selected items */
+@keyframes ds-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+/* DS-style slide in from right */
+@keyframes ds-slide-in-right {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+/* DS-style slide out to right */
+@keyframes ds-slide-out-right {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+
+/* DS-style fade in */
+@keyframes ds-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Loading pulse for skeletons */
+@keyframes ds-skeleton-pulse {
+  0%, 100% {
+    background-color: var(--ds-bg-card);
+  }
+  50% {
+    background-color: var(--ds-bg-card-hover);
+  }
+}
+
+/* Sprite idle bob */
+@keyframes ds-sprite-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* Utility classes */
+.ds-blink {
+  animation: ds-blink 1s step-end infinite;
+}
+
+.ds-bob {
+  animation: ds-bob 2s ease-in-out infinite;
+}
+
+.ds-sprite-bob {
+  animation: ds-sprite-bob 3s ease-in-out infinite;
+}
+
+.ds-skeleton {
+  animation: ds-skeleton-pulse 1.5s ease-in-out infinite;
+  border-radius: var(--ds-radius-sm);
+}

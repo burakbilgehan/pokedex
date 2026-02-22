@@ -1,0 +1,310 @@
+/* Main drawer panel */
+.drawer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--ds-bg-dark);
+  overflow: hidden;
+}
+
+/* DS-style title bar / chrome */
+.titleBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--ds-space-sm) var(--ds-space-md);
+  background: linear-gradient(180deg, var(--ds-bg-light) 0%, var(--ds-bg-medium) 100%);
+  border-bottom: var(--ds-pixel-border);
+  flex-shrink: 0;
+}
+
+.titleInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-md);
+}
+
+.dexNumber {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-sm);
+  color: var(--ds-text-muted);
+}
+
+.pokemonName {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-lg);
+  color: var(--ds-text-primary);
+  margin: 0;
+}
+
+.closeButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-bg-card);
+  color: var(--ds-text-secondary);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-sm);
+  cursor: pointer;
+  transition: background var(--ds-transition-fast), color var(--ds-transition-fast);
+}
+
+.closeButton:hover {
+  background: var(--ds-accent-red);
+  color: #fff;
+}
+
+/* Scrollable body */
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--ds-space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-lg);
+}
+
+/* Sprite area */
+.spriteArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ds-space-sm);
+  padding: var(--ds-space-lg) 0;
+  min-height: 220px;
+  background: var(--ds-bg-surface);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-md);
+  box-shadow: var(--ds-shadow-inset);
+}
+
+.spriteContainer {
+  animation: ds-sprite-bob 3s ease-in-out infinite;
+}
+
+.spriteControls {
+  display: flex;
+  gap: var(--ds-space-sm);
+}
+
+.spriteToggle {
+  padding: var(--ds-space-xs) var(--ds-space-sm);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-bg-card);
+  color: var(--ds-text-secondary);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  cursor: pointer;
+  transition: background var(--ds-transition-fast), color var(--ds-transition-fast);
+}
+
+.spriteToggle:hover {
+  background: var(--ds-bg-card-hover);
+  color: var(--ds-text-primary);
+}
+
+.spriteToggleActive {
+  background: var(--ds-accent-blue);
+  color: #fff;
+  border-color: var(--ds-border-focus);
+}
+
+.spriteToggleActive:hover {
+  background: var(--ds-accent-blue);
+}
+
+/* Type badges row */
+.typesRow {
+  display: flex;
+  gap: var(--ds-space-sm);
+  justify-content: center;
+}
+
+/* Genus / category line */
+.genus {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+/* Physical info (height/weight) */
+.physicalRow {
+  display: flex;
+  gap: var(--ds-space-md);
+}
+
+.physicalItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ds-space-xs);
+  padding: var(--ds-space-sm);
+}
+
+.physicalLabel {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-muted);
+  text-transform: uppercase;
+}
+
+.physicalValue {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-sm);
+  color: var(--ds-text-primary);
+}
+
+/* Stats section */
+.statsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Abilities section */
+.abilitiesList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-sm);
+}
+
+.abilityChipWrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.abilityChip {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-xs);
+  padding: var(--ds-space-xs) var(--ds-space-sm);
+  background: var(--ds-bg-card);
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-primary);
+  text-transform: capitalize;
+  cursor: pointer;
+  width: 100%;
+  justify-content: flex-start;
+  transition: background var(--ds-transition-fast);
+}
+
+.abilityChip:hover {
+  background: var(--ds-bg-card-hover);
+}
+
+.abilityChipExpanded {
+  border-radius: var(--ds-radius-sm) var(--ds-radius-sm) 0 0;
+}
+
+.expandIcon {
+  margin-left: auto;
+  font-size: 0.4rem;
+  color: var(--ds-text-muted);
+}
+
+.abilityDescription {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 300ms ease, padding 300ms ease;
+  padding: 0 8px;
+  font-family: var(--ds-font-mono);
+  font-size: var(--ds-font-xs);
+  color: var(--ds-text-secondary);
+  line-height: 1.6;
+  background: var(--ds-bg-surface);
+  border-radius: 0 0 4px 4px;
+}
+
+.abilityDescriptionOpen {
+  max-height: 200px;
+  padding: 8px;
+}
+
+.hiddenBadge {
+  font-family: var(--ds-font-pixel);
+  font-size: 0.4rem;
+  color: var(--ds-accent-yellow);
+  text-transform: uppercase;
+}
+
+/* Flavor text / description */
+.flavorText {
+  font-family: var(--ds-font-mono);
+  font-size: var(--ds-font-sm);
+  color: var(--ds-text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Alternate forms tabs */
+.formTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-sm);
+  padding: var(--ds-space-xs) 0;
+  justify-content: center;
+}
+
+.formTab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  min-width: 80px;
+  border: var(--ds-pixel-border-light);
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-bg-card);
+  color: var(--ds-text-secondary);
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  cursor: pointer;
+  transition: background var(--ds-transition-fast), color var(--ds-transition-fast);
+  text-transform: capitalize;
+}
+
+.formTabLabel {
+  font-family: var(--ds-font-pixel);
+  font-size: var(--ds-font-xs);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.formTab:hover {
+  background: var(--ds-bg-card-hover);
+  color: var(--ds-text-primary);
+}
+
+.formTabActive {
+  background: var(--ds-accent-blue);
+  color: #fff;
+  border-color: var(--ds-border-focus);
+}
+
+.formTabActive:hover {
+  background: var(--ds-accent-blue);
+}
+
+/* Loading / error states within drawer */
+.stateContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--ds-space-xl);
+}
