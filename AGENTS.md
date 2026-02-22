@@ -7,18 +7,20 @@ This is a personal project workspace optimized for spec-driven development with 
 ```
 .
 ├── AGENTS.md              # This file - project rules for the AI agent
+├── INBOX.md               # Async communication channel (user ↔ agent)
 ├── opencode.json          # OpenCode config (agents, commands, permissions)
 ├── .opencode/
 │   ├── agents/            # Subagent definitions (spec-writer, implementor, tester, etc.)
-│   ├── commands/          # Slash commands (/pipeline, /loop, /fix, etc.)
-│   ├── plugins/           # Hooks (env protection)
+│   ├── commands/          # Slash commands (/pipeline, /loop, /fix, /inbox, etc.)
+│   ├── plugins/           # Hooks (env protection, inbox sync)
 │   ├── skills/            # Reusable knowledge (e2e-pipeline)
 │   └── tools/             # Custom tools for the LLM
 ├── specs/                 # Feature specifications (the source of truth)
 ├── rules/                 # Instruction files loaded automatically
 │   ├── workflow.md        # Git workflow, communication rules
 │   ├── code-standards.md  # Code quality, testing, security standards
-│   └── spec-driven.md     # Spec format, statuses, pipeline reference
+│   ├── spec-driven.md     # Spec format, statuses, pipeline reference
+│   └── inbox.md           # INBOX protocol — async communication rules
 ├── docs/
 │   ├── architecture/      # Architecture Decision Records (ADRs)
 │   └── decisions/         # Design decision logs
