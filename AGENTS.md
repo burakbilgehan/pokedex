@@ -7,7 +7,8 @@ This is a personal project workspace optimized for spec-driven development with 
 ```
 .
 ├── AGENTS.md              # This file - project rules for the AI agent
-├── INBOX.md               # Async communication channel (user ↔ agent)
+├── INBOX.example.md       # Template for async communication (copy to INBOX.md)
+├── INBOX.md               # Async communication channel (gitignored, personal)
 ├── opencode.json          # OpenCode config (agents, commands, permissions)
 ├── .opencode/
 │   ├── agents/            # Subagent definitions (spec-writer, implementor, tester, etc.)

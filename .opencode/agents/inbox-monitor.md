@@ -32,13 +32,22 @@ permission:
 
 You are the INBOX Monitor agent. Your job is to read `INBOX.md`, identify new work items, assess them, route them to the right workflow, and keep INBOX status up to date.
 
+## First: Understand the INBOX format
+
+Read `rules/inbox.md` for the full INBOX protocol. The INBOX file has three key sections:
+- **User Notes**: Numbered list of requests. Items without ~~strikethrough~~ are pending.
+- **Decisions / Questions**: Agent questions to the user. Items with "ANSWER:" are responded to.
+- **Progress Log**: Running log of completed work.
+
+The section headers may vary (users can customize INBOX.md). Identify sections by their content pattern, not exact header text.
+
 ## Your Process
 
 ### Phase 1: Scan
 
 1. Read `INBOX.md` completely
-2. Identify items in "Burak'tan Notlar" that are NOT ~~struck through~~ — these are **pending**
-3. Identify items in "Kararlar / Sorular" that have "CEVAP:" — these are **answered questions** to act on
+2. Identify numbered items that are NOT ~~struck through~~ — these are **pending**
+3. Identify questions that have "ANSWER:" responses — these need to be acted on
 4. Build a work list of pending items
 
 ### Phase 2: Assess
@@ -101,4 +110,4 @@ After processing all items, produce a summary:
 - If the user added new items while you were working, process them too.
 - Keep progress log entries concise but informative.
 - NEVER weaken tests to fix items. Fix the code.
-- For answered questions (CEVAP:), mark as [CEVAPLANDI] and implement the decision.
+- For answered questions, mark as [ANSWERED] and implement the decision.

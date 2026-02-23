@@ -2,27 +2,29 @@
 
 ## Overview
 
-`INBOX.md` is the async communication channel between the user (Burak) and OpenCode. It is the **primary interface** for receiving work requests, posting decisions/questions, and tracking progress.
+`INBOX.md` is the async communication channel between the user and the AI agent. It is the **primary interface** for receiving work requests, posting decisions/questions, and tracking progress.
+
+INBOX.md is personal to each user and is NOT tracked in git (see `.gitignore`). A template is provided at `INBOX.example.md`.
 
 ## File Structure
 
 ```markdown
-# [Project Name] - Iletisim Dosyasi
+# [Project Name] - Communication File
 
-## Durum: [AKTIF | TAMAMLANDI | BEKLEMEDE]
+## Status: [ACTIVE | COMPLETED | WAITING]
 
-### Ilerleme Logu
-_(En yeni uste eklenir)_
+### Progress Log
+_(Newest first)_
 - **[Summary]** - Details
 
 ---
 
-## Kararlar / Sorular (OpenCode -> Burak)
-> Questions that need user input. User answers with "CEVAP:" prefix.
+## Decisions / Questions (Agent -> User)
+> Questions that need user input. User answers with "ANSWER:" prefix.
 
 ---
 
-## Burak'tan Notlar
+## User Notes
 > Numbered list of requests. Completed items get ~~strikethrough~~ + checkmark.
 ```
 
@@ -32,8 +34,8 @@ _(En yeni uste eklenir)_
 
 At the START of every new conversation, the agent MUST:
 1. Read `INBOX.md`
-2. Scan "Burak'tan Notlar" for items WITHOUT ~~strikethrough~~ — these are new/pending
-3. Scan "Kararlar / Sorular" for items with "CEVAP:" — these are answered questions
+2. Scan "User Notes" for items WITHOUT ~~strikethrough~~ — these are new/pending
+3. Scan "Decisions / Questions" for items with "ANSWER:" — these are answered questions
 4. Determine what work is needed
 
 ### 2. Check After Every Major Action
@@ -56,19 +58,19 @@ Each completed item gets:
 ### 4. Posting Questions
 
 When the agent needs user input:
-1. Add the question to "Kararlar / Sorular" section
+1. Add the question to "Decisions / Questions" section
 2. Number it sequentially
-3. Mark as `[BEKLIYOR]` (waiting)
+3. Mark as `[WAITING]`
 4. Continue with other work if possible
-5. When user responds with "CEVAP:", mark as `[CEVAPLANDI]` and act on it
+5. When user responds with "ANSWER:", mark as `[ANSWERED]` and act on it
 
 ### 5. Progress Updates
 
 After completing an INBOX batch:
-1. Update "Ilerleme Logu" with a summary line (newest first)
-2. Update "Son guncelleme" date
-3. If all items are done, set "Durum" to TAMAMLANDI
-4. If items remain, keep "Durum" as AKTIF
+1. Update "Progress Log" with a summary line (newest first)
+2. Update "Last updated" date
+3. If all items are done, set "Status" to COMPLETED
+4. If items remain, keep "Status" as ACTIVE
 
 ### 6. Priority Assessment
 
@@ -98,6 +100,6 @@ Small fixes (CSS tweaks, text changes, config adjustments) do NOT need a spec �
 
 ## Language Convention
 
-- INBOX content is in **Turkish** (user's language)
-- Code, comments, commit messages, and technical details are in **English**
-- Agent responses in INBOX follow the existing Turkish format
+- INBOX content can be in **any language** the user prefers
+- Code, comments, commit messages, and technical details are always in **English**
+- The agent adapts to whichever language the user writes in

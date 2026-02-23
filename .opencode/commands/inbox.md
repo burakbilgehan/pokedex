@@ -19,7 +19,7 @@ Read `rules/inbox.md` for the full INBOX protocol — file structure, item lifec
 Full scan-and-process cycle:
 1. Read `INBOX.md`
 2. Identify all pending items (not struck through)
-3. Identify answered questions (CEVAP:)
+3. Identify answered questions (ANSWER:)
 4. Assess priority and complexity of each
 5. Process items in priority order:
    - Bug fixes first
@@ -32,8 +32,8 @@ Full scan-and-process cycle:
 Read-only scan — report what's pending without executing:
 1. Read `INBOX.md`
 2. List all pending items with assessment (category, complexity, suggested route)
-3. List any unanswered questions from OpenCode
-4. List any answered questions from user
+3. List any unanswered questions from the agent
+4. List any answered questions from the user
 5. Do NOT modify anything
 
 ### `/inbox status`
@@ -45,8 +45,8 @@ Quick status check:
 ### `/inbox ask <question>`
 Post a question to the user via INBOX:
 1. Read current INBOX.md
-2. Add numbered question to "Kararlar / Sorular" section
-3. Mark as `[BEKLIYOR]`
+2. Add numbered question to "Decisions / Questions" section
+3. Mark as `[WAITING]`
 4. Report the question was posted
 
 ## Processing Rules
